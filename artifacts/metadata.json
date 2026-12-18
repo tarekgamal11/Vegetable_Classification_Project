@@ -1,0 +1,35 @@
+{
+  "format_version": 1,
+  "model_name": "VegVision_CNN",
+  "model_sha256": "4af73ccabf3034b0986c8e1336b9ecdabe8cbfd35b568a443e0bd8c48e952a36",
+  "class_names": [
+    "Bean",
+    "Bitter_Gourd",
+    "Bottle_Gourd",
+    "Brinjal",
+    "Broccoli",
+    "Cabbage",
+    "Capsicum",
+    "Carrot",
+    "Cauliflower",
+    "Cucumber",
+    "Papaya",
+    "Potato",
+    "Pumpkin",
+    "Radish",
+    "Tomato"
+  ],
+  "image_size": [
+    160,
+    160
+  ],
+  "input_range": [
+    0,
+    255
+  ],
+  "color_mode": "RGB",
+  "resize": "bilinear",
+  "normalization": "inside model",
+  "tensorflow_version": "2.21.0",
+  "architecture": "Four convolutional stages with batch normalization, ReLU and max pooling; global average pooling, compact dense classifier, dropout, and softmax."
+}

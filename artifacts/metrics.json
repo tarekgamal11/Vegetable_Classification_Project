@@ -1,0 +1,19 @@
+{
+  "model_sha256": "4af73ccabf3034b0986c8e1336b9ecdabe8cbfd35b568a443e0bd8c48e952a36",
+  "test_accuracy": 0.9916666746139526,
+  "test_loss": 0.03969801962375641,
+  "test_top3_accuracy": 0.9980000257492065,
+  "validation_accuracy": 0.9909999966621399,
+  "macro_precision": 0.9916802560832337,
+  "macro_recall": 0.9916666666666666,
+  "macro_f1": 0.9916512880559647,
+  "test_images": 3000,
+  "parameters": 869487,
+  "best_epoch": 24,
+  "epochs_trained": 30,
+  "split_counts": {
+    "Train": 15000,
+    "Validation": 3000,
+    "Test": 3000
+  }
+}
